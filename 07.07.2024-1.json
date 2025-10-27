@@ -1,0 +1,25 @@
+{
+    "name": "Steven Garcia",
+    "age": 10,
+    "address": {
+        "street": "Nelson Drive",
+        "city": "Edwardfurt",
+        "state": "Vermont",
+        "zip": "31486"
+    },
+    "contact": {
+        "phone": "001-991-705-5720x03802",
+        "servicePhone": "800905776"
+    },
+    "birthday": "2015-15-07",
+    "ip": "220.145.82.121",
+    "foo": "bar",
+    "profile": {
+        "about": "Trial mention serious contain deal trip. Attorney home right throughout.\nThis approach knowledge. Memory serve free under. Project staff environmental lay live movement.",
+        "bio": "Pay yes appear art avoid worry factor thousand. Score feel choice morning to. Eight simple room way type process.\nEffort kitchen raise analysis spring. Game month seat speech know civil maintain."
+    },
+    "currency": [
+        "AUD",
+        "Australian dollar"
+    ]
+}
