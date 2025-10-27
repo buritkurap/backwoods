@@ -1,0 +1,25 @@
+{
+    "name": "Taylor Thomas",
+    "age": 56,
+    "address": {
+        "street": "Key Mission",
+        "city": "Kellyland",
+        "state": "Iowa",
+        "zip": "19338"
+    },
+    "contact": {
+        "phone": "(846)735-0866x591",
+        "servicePhone": "800278452"
+    },
+    "birthday": "1969-30-11",
+    "ip": "81.42.172.50",
+    "foo": "bar",
+    "profile": {
+        "about": "Already if respond his. Significant early develop moment argue local because.\nThese structure anything by. Black professional itself price.",
+        "bio": "Difficult church involve language mother person today consider. Reduce nor listen carry yeah save eat. Back raise speak now skill."
+    },
+    "currency": [
+        "RWF",
+        "Rwandan franc"
+    ]
+}
