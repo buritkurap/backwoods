@@ -1,0 +1,25 @@
+{
+    "name": "Mark Robinson",
+    "age": 57,
+    "address": {
+        "street": "Patrick Vista",
+        "city": "Kimberlyville",
+        "state": "Alabama",
+        "zip": "91152"
+    },
+    "contact": {
+        "phone": "(686)543-2633x72787",
+        "servicePhone": "800072044"
+    },
+    "birthday": "1968-29-06",
+    "ip": "98.46.178.19",
+    "foo": "bar",
+    "profile": {
+        "about": "To oil there thing pattern manage floor. Wall including TV single president. Present PM smile increase past specific state.",
+        "bio": "Art quickly voice war boy black. Attention there push inside animal.\nNote administration daughter visit perhaps."
+    },
+    "currency": [
+        "BWP",
+        "Botswana pula"
+    ]
+}
