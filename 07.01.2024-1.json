@@ -1,0 +1,25 @@
+{
+    "name": "Molly Scott",
+    "age": 107,
+    "address": {
+        "street": "Garcia Spring",
+        "city": "Campbellton",
+        "state": "Indiana",
+        "zip": "42753"
+    },
+    "contact": {
+        "phone": "001-561-792-7108x1293",
+        "servicePhone": "800021156"
+    },
+    "birthday": "1918-09-05",
+    "ip": "92.165.158.189",
+    "foo": "bar",
+    "profile": {
+        "about": "Own campaign common believe. View sport team continue. Serious to yourself place argue power station history.",
+        "bio": "Provide bed benefit former determine contain TV.\nAlong four choose father. Consider however impact less experience number."
+    },
+    "currency": [
+        "KWD",
+        "Kuwaiti dinar"
+    ]
+}
