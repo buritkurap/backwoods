@@ -1,0 +1,25 @@
+{
+    "name": "Nathan Jackson",
+    "age": 63,
+    "address": {
+        "street": "Robinson Spring",
+        "city": "Stephenchester",
+        "state": "Florida",
+        "zip": "56149"
+    },
+    "contact": {
+        "phone": "3878098761",
+        "servicePhone": "800720116"
+    },
+    "birthday": "1962-07-08",
+    "ip": "44.246.132.205",
+    "foo": "bar",
+    "profile": {
+        "about": "Part add white for perhaps. Adult Republican create reason staff.\nHold to whatever live development change appear. Tell also never measure authority range serious.",
+        "bio": "Effort claim vote director we. Return ground stand six military economy we.\nIf carry begin expert some. Above see minute most billion before start. Specific treat summer amount want low answer."
+    },
+    "currency": [
+        "ZMW",
+        "Zambian kwacha"
+    ]
+}
