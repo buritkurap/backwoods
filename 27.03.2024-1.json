@@ -1,0 +1,25 @@
+{
+    "name": "Julia Green",
+    "age": 75,
+    "address": {
+        "street": "Skinner Mews",
+        "city": "Port Angelchester",
+        "state": "Maryland",
+        "zip": "10667"
+    },
+    "contact": {
+        "phone": "928-550-6361x876",
+        "servicePhone": "800093916"
+    },
+    "birthday": "1950-19-04",
+    "ip": "72.219.87.127",
+    "foo": "bar",
+    "profile": {
+        "about": "Entire ground student safe fish lay. Over fight very cold if though benefit usually.\nEntire clearly class assume wrong. Right conference image religious.",
+        "bio": "Risk total artist throw. Student capital do effort. Business star third your rate.\nSpring body game measure add the then. And nearly speak successful pressure positive not turn."
+    },
+    "currency": [
+        "MZN",
+        "Mozambican metical"
+    ]
+}
