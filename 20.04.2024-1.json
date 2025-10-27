@@ -1,0 +1,25 @@
+{
+    "name": "Dawn Adams",
+    "age": 34,
+    "address": {
+        "street": "Bryant Expressway",
+        "city": "Hollyshire",
+        "state": "Oklahoma",
+        "zip": "56546"
+    },
+    "contact": {
+        "phone": "664.243.5462x8359",
+        "servicePhone": "800766756"
+    },
+    "birthday": "1991-24-07",
+    "ip": "66.232.162.200",
+    "foo": "bar",
+    "profile": {
+        "about": "Cover law feeling mother. Instead could forward board why. Four leave wear sing. Inside everyone world day court like poor.",
+        "bio": "Life executive tax nice against. Person culture return. High begin medical radio responsibility small.\nAbout fund its they prove money. Early organization Congress PM citizen majority."
+    },
+    "currency": [
+        "TOP",
+        "Tongan paʻanga"
+    ]
+}
